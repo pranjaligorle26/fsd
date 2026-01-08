@@ -2,48 +2,87 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Simple Web Page</title>
+  <title>ABC College</title>
 
   <!-- Internal CSS -->
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f2f2f2;
-      text-align: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f4f6f8;
     }
 
     header {
-      background: #4CAF50;
+      background: #0d6efd;
       color: white;
       padding: 20px;
+      text-align: center;
     }
 
-    section {
-      margin-top: 80px;
+    nav {
+      background: #084298;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #0d6efd, #6ea8fe);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .container {
+      padding: 40px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      width: 260px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
     }
 
     button {
-      padding: 12px 20px;
-      font-size: 16px;
+      padding: 10px 18px;
       border: none;
       border-radius: 5px;
-      background: #4CAF50;
+      background: #0d6efd;
       color: white;
       cursor: pointer;
     }
 
     button:hover {
-      background: #45a049;
-    }
-
-    footer {
-      position: fixed;
-      bottom: 0;
-      width: 100%;
-      background: #333;
-      color: white;
-      padding: 10px;
+      background: #084298;
     }
   </style>
 </head>
@@ -51,27 +90,56 @@
 <body>
 
   <header>
-    <h1>My Simple Web Page 🌐</h1>
-    <p>HTML | Internal CSS | Internal JS</p>
+    <h1>Suryodaya College of Engineering and Technology</h1>
+    <p>Excellence in Education Since 1998</p>
   </header>
 
-  <section>
-    <h2>Click the button</h2>
-    <button onclick="showText()">Click Me</button>
-    <p id="output"></p>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Courses</a>
+    <a href="#">Admissions</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to Suryodaya College of Engineering and Technology</h2>
+    <p>Empowering students with quality education and skills</p>
+    <button onclick="applyNow()">Apply Now</button>
+  </section>
+
+  <section class="container">
+    <h2 style="text-align:center;">Our Courses</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Computer Science</h3>
+        <p>B.Tech | M.Tech</p>
+      </div>
+
+      <div class="card">
+        <h3>Mechanical</h3>
+        <p>B.Tech | Diploma</p>
+      </div>
+
+      <div class="card">
+        <h3>Electrical</h3>
+        <p>B.Tech | Diploma</p>
+      </div>
+    </div>
   </section>
 
   <footer>
-    <p>© 2026 Web Page</p>
+    <p>© 2026 Suryodaya College of Engineering and Technology| All Rights Reserved</p>
   </footer>
 
   <!-- Internal JavaScript -->
   <script>
-    function showText() {
-      document.getElementById("output").innerText =
-        "✅ JavaScript is working successfully!";
+    function applyNow() {
+      alert("Thank you for your interest! Admission form will open soon.");
     }
   </script>
 
 </body>
 </html>
+
