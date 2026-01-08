@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Web Page</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      text-align: center;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+    }
+
+    section {
+      margin-top: 80px;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: #333;
+      color: white;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>My Simple Web Page 🌐</h1>
+    <p>HTML | Internal CSS | Internal JS</p>
+  </header>
+
+  <section>
+    <h2>Click the button</h2>
+    <button onclick="showText()">Click Me</button>
+    <p id="output"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Web Page</p>
+  </footer>
+
+  <!-- Internal JavaScript -->
+  <script>
+    function showText() {
+      document.getElementById("output").innerText =
+        "✅ JavaScript is working successfully!";
+    }
+  </script>
+
+</body>
+</html>
